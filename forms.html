@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        #tb1 th,#tb1 td{
+            border: 2px solid coral;
+            padding: 8px;
+            width: 100px;
+        }
+        #tb1 th{
+            background-color:cadetblue ;
+        }
+        .txta{
+            width: 300px;
+            height: 100px;
+            resize: none;
+            font-size:30px;
+        }
+        *{
+            justify-items: center;
+        }
+        #tb2 td{
+            padding: 10px;
+        }
+        .txtw{
+            width:355px;
+        }
+    </style>
+</head>
+<body>
+    <form>
+        <table id="tb1" cellspacing="0">
+            <thead>
+                <tr>
+                    <th>Name</th>
+                    <th>Value</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Name: </td>
+                    <td><input type="text"></td>
+                </tr>
+                <tr>
+                    <td>Sex</td>
+                    <td><input type="radio" name="gen">Male <br><input type="radio" name="gen">Female</td>
+                </tr>
+                <tr>
+                    <td>Eye color</td>
+                    <td><select name="color" value="select">
+                        <option value="" disabled selected>select a color...</option>
+                        <option value="blue">Blue</option>
+                        <option value="or">orangered</option>
+                    </select> </td>
+                </tr>
+                <tr>
+                    <td>Check all that apply</td>
+                    <td><input type="checkbox" name="6f" id="">Over 6 feet tall <br><input type="checkbox" name="200p" id="">Over 200 pounds</td>
+                </tr>
+                <tr>
+                    <td colspan="2">Describe your athletic ability <br><textarea name="ability" id="" class="txta"></textarea></td>
+                </tr>
+                <tr>
+                    <td colspan="2" style="text-align: center;"><button>Enter my Information</button></td>
+                </tr>
+                
+            </tbody>
+        </table>
+    </form>
+    <hr style='width:1000px; border-color: aqua;'>
+    
+    <form>
+        <table id="tb2">
+            <tr>
+                <td><b>Name:</b></td>
+                <td><input type="text" name="firstname" placeholder="Firstname"></td> 
+                <td><input type="text" name="lastname" placeholder="Lastname"></td>
+            </tr>
+            <tr>
+                <td><b>Title:</b></td>
+                <td colspan="2"><input type="text" name="title" id="" class="txtw"></td>
+            </tr>
+            <tr>
+                <td><b>Company:</b></td>
+                <td colspan="2"><input type="text" name="company" class="txtw" id=""></td>
+            </tr>
+            <tr>
+                <td><b>E-mail:</b></td>
+                <td colspan="2"><input type="text" name="email" class="txtw" id=""></td>
+            </tr>
+            <tr>
+                <td><b>Phone Number:</b></td>
+                <td style="text-align: end;"><input type="number" style="width: 50px;"></td>
+                <td><input type="number"></td>
+            </tr>
+        </table>
+        <b>Date of Birth:</b>
+        <select name="month" id="">
+            <option value="" disabled selected>Month</option>
+            <option value="Jan">January</option>
+            <option value="Feb">February</option>
+            <option value="Mar">March</option>
+            <option value="Apr">April</option>
+            <option value="May">May</option>
+            <option value="Jun">June</option>
+            <option value="Jul">July</option>
+            <option value="Aug">August</option>
+            <option value="Sept">September</option>
+            <option value="Oct">October</option>
+            <option value="Nov">November</option>
+            <option value="Dec">December</option>
+        </select>
+    </form>
+</body>
+</html>
